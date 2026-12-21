@@ -820,7 +820,7 @@ export default function App() {
                         </div>
                         <div>
                           <h4 className="text-neutral-400 text-sm font-heading uppercase tracking-wider mb-1">{t.contact.lblPhone}</h4>
-                          <a href="https://wa.link/lip4pk" target="_blank" rel="noopener noreferrer" className="text-base md:text-xl text-white hover:text-teal-400 transition-colors break-words">{t.contact.valPhone}</a>
+                          <a href="https://wa.me/50683987555" target="_blank" rel="noopener noreferrer" className="text-base md:text-xl text-white hover:text-teal-400 transition-colors break-words">{t.contact.valPhone}</a>
                         </div>
                       </div>
                       <div className="flex items-start group">
